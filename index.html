@@ -1177,7 +1177,7 @@ void main() {
   }
   flapV(f, cls) {
     const active = f.n > 0 && (f.cur !== f.tgt || f.extra > 0 || f.settleAt > performance.now());
-    return { id: f.id, cur: f.cur, prev: f.prev, cls: cls + ' ' + (!active ? 'k0' : f.n % 2 ? 'ka' : 'kb') };
+    return { id: f.id, cur: f.cur, prev: active ? f.prev : f.cur, cls: cls + ' ' + (!active ? 'k0' : f.n % 2 ? 'ka' : 'kb') };
   }
   // Only the four text leaves of a moving flap need to change.
   paintFlap(f, settleOnly) {
@@ -1191,6 +1191,7 @@ void main() {
       cell = cache[f.id] = { el: el, text: ['.fx-h.t > span','.fx-h.b > span','.fx-f.t > span','.fx-f.b > span'].map(leaf) };
     }
     if (settleOnly) {
+      if (cell.text[1] && cell.text[1].textContent !== f.cur) cell.text[1].textContent = f.cur;
       const cl = cell.el.classList;
       if (!cl.contains('k0')) { cl.add('k0'); cl.remove('ka', 'kb'); }
       return;
@@ -1212,6 +1213,7 @@ void main() {
       if (f.cur === f.tgt && f.extra <= 0) {
         if (f.settleAt && now >= f.settleAt) {
           f.settleAt = 0;
+          f.prev = f.cur;
           this.paintFlap(f, true);
         } else if (f.settleAt) {
           busy = true;
