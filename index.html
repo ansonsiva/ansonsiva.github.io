@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.dayxlab.com/">
 <link rel="stylesheet" href="/assets/dayx/enhancements.css">
+<script>window.__resources=window.__resources||{};</script>
 <script src="/assets/dayx/language.js"></script>
 <script src="/assets/dayx/react.production.min.js" defer></script>
 <script src="/assets/dayx/react-dom.production.min.js" defer></script>
@@ -222,7 +223,7 @@ body{margin:0}
 .dx-odo-m{display:inline-block;height:1.25em;overflow:hidden;width:.62em;text-align:center;vertical-align:top}
 .dx-reel-m{display:block;transition:transform .45s cubic-bezier(.2,.9,.2,1)}
 .dx-reel-m span{display:block;height:1.25em;line-height:1.25em}
-.fx{position:relative;flex:none;display:block;width:clamp(58px,8.4vw,120px);height:clamp(80px,11.6vw,166px);font-family:'Barlow Condensed','Oswald','Arial Narrow',sans-serif;font-weight:600;font-size:clamp(70px,10vw,144px);line-height:1;color:#F3F0E8;perspective:520px;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 14px 24px -10px rgba(0,0,0,.6),0 2px 3px rgba(0,0,0,.4)}
+.fx{position:relative;flex:none;display:block;width:clamp(58px,8.4vw,120px);height:clamp(80px,11.6vw,166px);font-family:'Barlow Condensed','Oswald','Arial Narrow',sans-serif;font-weight:600;font-size:clamp(70px,10vw,144px);line-height:1;color:#F3F0E8;perspective:520px;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 14px 24px -10px rgba(0,0,0,.6),0 2px 3px rgba(0,0,0,.4);contain:layout style paint}
 .fx.s{width:clamp(30px,3.7vw,52px);height:clamp(42px,5.2vw,72px);font-size:clamp(36px,4.5vw,62px);border-radius:5px;perspective:300px}
 .fx-h,.fx-f{position:absolute;left:0;right:0;height:50%;overflow:hidden}
 .fx-h.t,.fx-f.t{top:0;border-radius:8px 8px 0 0;background:linear-gradient(#2a2a2e,#1f1f22)}
@@ -237,17 +238,17 @@ body{margin:0}
 .fx-f.b{transform-origin:50% 0;transform:rotateX(0deg)}
 .fx::after{content:'';position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#070708;z-index:3}
 .fx::before{content:'';position:absolute;left:-3px;right:-3px;top:50%;height:8px;margin-top:-4px;border-radius:2px;background:linear-gradient(90deg,#3a3a3f 0 4px,transparent 4px calc(100% - 4px),#3a3a3f calc(100% - 4px));z-index:4}
-.fx.k0 .fx-f{display:none}
+.fx.k0 .fx-f,.fx.k0 .fx-sh{display:none}
 .fx-h.t{box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
-.fx-sh{position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.12));opacity:0;pointer-events:none}
-.fx.ka .fx-f.t{animation:fxTopA .1s cubic-bezier(.55,0,.95,.6) both}
-.fx.ka .fx-f.b{animation:fxBotA .18s cubic-bezier(.2,.9,.3,1.35) .1s both}
-.fx.kb .fx-f.t{animation:fxTopB .1s cubic-bezier(.55,0,.95,.6) both}
-.fx.kb .fx-f.b{animation:fxBotB .18s cubic-bezier(.2,.9,.3,1.35) .1s both}
-.fx.ka .fx-sh{animation:fxShA .26s ease-out both}
-.fx.kb .fx-sh{animation:fxShB .26s ease-out both}
-.fx.m.ka .fx-f.t,.fx.m.kb .fx-f.t{animation-duration:.04s}
-.fx.m.ka .fx-f.b,.fx.m.kb .fx-f.b{animation-duration:.07s;animation-delay:.04s}
+.fx-sh{position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.1));opacity:0;pointer-events:none}
+.fx.ka .fx-f.t{animation:fxTopA .09s cubic-bezier(.55,0,.95,.6) both}
+.fx.ka .fx-f.b{animation:fxBotA .15s cubic-bezier(.2,.9,.3,1.25) .09s both}
+.fx.kb .fx-f.t{animation:fxTopB .09s cubic-bezier(.55,0,.95,.6) both}
+.fx.kb .fx-f.b{animation:fxBotB .15s cubic-bezier(.2,.9,.3,1.25) .09s both}
+.fx.ka .fx-sh{animation:fxShA .22s ease-out both}
+.fx.kb .fx-sh{animation:fxShB .22s ease-out both}
+.fx.m.ka .fx-f.t,.fx.m.kb .fx-f.t{animation-duration:.045s}
+.fx.m.ka .fx-f.b,.fx.m.kb .fx-f.b{animation-duration:.065s;animation-delay:.045s}
 .fx.m.ka .fx-sh,.fx.m.kb .fx-sh{animation-duration:.11s}
 @keyframes fxShA{0%{opacity:0}40%{opacity:1}100%{opacity:0}}
 @keyframes fxShB{0%{opacity:0}40%{opacity:1}100%{opacity:0}}
@@ -267,10 +268,10 @@ body{margin:0}
 .fx-btn{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(243,240,232,.2);background:transparent;color:#F3F0E8;font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.08em;cursor:pointer;transition:border-color .2s,color .2s}
 .fx-btn:hover{border-color:#F2B85B;color:#F2B85B}
 .fx-btn[aria-pressed="true"]{border-color:#F2B85B;color:#F2B85B}
-@keyframes fxTopA{from{transform:rotateX(0deg);filter:brightness(1)}to{transform:rotateX(-90deg);filter:brightness(.55)}}
-@keyframes fxTopB{from{transform:rotateX(0deg);filter:brightness(1)}to{transform:rotateX(-90deg);filter:brightness(.55)}}
-@keyframes fxBotA{from{transform:rotateX(90deg);filter:brightness(1.5)}to{transform:rotateX(0deg);filter:brightness(1)}}
-@keyframes fxBotB{from{transform:rotateX(90deg);filter:brightness(1.5)}to{transform:rotateX(0deg);filter:brightness(1)}}
+@keyframes fxTopA{from{transform:rotateX(0deg)}to{transform:rotateX(-90deg)}}
+@keyframes fxTopB{from{transform:rotateX(0deg)}to{transform:rotateX(-90deg)}}
+@keyframes fxBotA{from{transform:rotateX(90deg)}to{transform:rotateX(0deg)}}
+@keyframes fxBotB{from{transform:rotateX(90deg)}to{transform:rotateX(0deg)}}
 .fx-colon{display:flex;flex-direction:column;gap:clamp(16px,2.2vw,32px);padding:0 clamp(2px,.4vw,6px);animation:dxblink 1s steps(1,end) infinite}
 .fx-colon i{display:block;width:clamp(8px,1vw,14px);height:clamp(8px,1vw,14px);border-radius:2px;background:#F3F0E8}
 .dx-tilt{position:relative;height:100%;border-radius:8px;transition:transform .35s cubic-bezier(.2,.8,.2,1);will-change:transform}
@@ -438,7 +439,7 @@ body{margin:0}
 </div>
 
 <!-- 24h scrubber = site index -->
-<div style="margin-top: auto; display: flex; flex-direction: column; gap: 6px; padding: 16px clamp(16px, 2vw, 24px) 8px; border-radius: 16px; border: 1px solid var(--dx-hero-line); background: var(--dx-hero-glass); -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%)">
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 6px; padding: 16px clamp(16px, 2vw, 24px) 8px; border-radius: 16px; border: 1px solid var(--dx-hero-line); background: var(--dx-hero-glass); -webkit-backdrop-filter: blur(10px) saturate(130%); backdrop-filter: blur(10px) saturate(130%)">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em; color: var(--dx-hero-muted)">
 <span>{{t.timelineHelp}}</span>
 <span style="color: var(--dx-hero-fg)">{{scrub.status}}</span>
@@ -821,7 +822,14 @@ class Component extends DCLogic {
     const words = en ? ['About', 'Works', 'Documents', 'Contact'] : ['关于', '作品', '文档', '联系'];
     v.sc = { aboutCn: en ? '' : words[0], aboutEn: 'About', worksCn: en ? '' : words[1], worksEn: 'Works', writingCn: en ? '' : words[2], writingEn: 'Documents', contactCn: en ? '' : words[3], contactEn: 'Elsewhere' };
     const d = new Date(this.state.now || Date.now());
-    v.meta.date = new Intl.DateTimeFormat(en ? 'en-US' : 'zh-CN', {weekday:'short', month:'short', day:'numeric'}).format(d);
+    const dateLocale = en ? 'en-US' : 'zh-CN';
+    const dateKey = dateLocale + ':' + d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate();
+    if (this._dateKey !== dateKey) {
+      this._dateKey = dateKey;
+      const fmt = this._dateFmts && this._dateFmts[dateLocale] || ((this._dateFmts = this._dateFmts || {})[dateLocale] = new Intl.DateTimeFormat(dateLocale, {weekday:'short', month:'short', day:'numeric'}));
+      this._dateVal = fmt.format(d);
+    }
+    v.meta.date = this._dateVal;
     if (en) {
       v.hud.day = { '今天':'Today', '明天':'Tomorrow', '后天':'Day after' }[v.hud.day] || 'Today';
       v.phase.cn = v.phase.en;
@@ -858,9 +866,11 @@ class Component extends DCLogic {
       const tg = e.target;
       this._hov = !!(tg && tg.closest && tg.closest('a,button,input,label'));
       const S = this._sky;
-      if (S && S.cv) {
-        const r = S.cv.getBoundingClientRect();
-        if (r.width && r.height) this._mouseN = [(e.clientX - r.left) / r.width, 1 - (e.clientY - r.top) / r.height];
+      if (S && S.width && S.height) {
+        const st = this._scrollState ? (this._scrollState.st || 0) : 0;
+        const x = (e.clientX - (S.left || 0)) / S.width;
+        const y = 1 - (e.clientY + st - (S.top || 0)) / S.height;
+        this._mouseN = [Math.max(0, Math.min(1, x)), Math.max(0, Math.min(1, y))];
       }
     };
     this._onLeave = () => { this._mIn = false; this._mx = -9999; this._my = -9999; };
@@ -870,7 +880,6 @@ class Component extends DCLogic {
     window.addEventListener('mousemove', this._onMove, { passive: true });
     document.addEventListener('mouseleave', this._onLeave);
     this._tick = setInterval(() => { if (!this._dead) this.setState({ now: Date.now() }); }, 1000);
-    if ((this.props.bootAnimation ?? true) && !this._reduce && this.preview() < 0) this.tween(0, this.target(t), 2600, 'out', 'boot');
     this._frameFn = (ts) => this.frame(ts);
     this._loopId = requestAnimationFrame(this._frameFn);
     let tries = 0;
@@ -878,15 +887,17 @@ class Component extends DCLogic {
       if (this._dead) return;
       if (!this.initAll() && tries++ < 40) this._bootT = setTimeout(boot, 100);
     };
-    boot();
-    this._m = [setTimeout(() => this.measure(), 300), setTimeout(() => this.measure(), 1500)];
-    this.setState({ now: t });
+    this._initRaf = requestAnimationFrame(boot);
+    this._m = [setTimeout(() => this.measure(), 1200)];
   }
 
   componentWillUnmount() {
     this._dead = true;
     clearInterval(this._tick);
     clearTimeout(this._bootT);
+    clearTimeout(this._skyTimer);
+    if (this._skyIdle && window.cancelIdleCallback) cancelIdleCallback(this._skyIdle);
+    cancelAnimationFrame(this._initRaf);
     (this._m || []).forEach((id) => clearTimeout(id));
     cancelAnimationFrame(this._loopId);
     cancelAnimationFrame(this._sraf);
@@ -906,10 +917,14 @@ class Component extends DCLogic {
       this._layoutObserver.observe(root);
     }
     if (!this._sky && !this._skyFail) {
-      try { this.initSky(root.querySelector('.dx-sky')); } catch (e) { this._sky = null; this._skyFail = true; }
+      const initWebGL = () => {
+        if (this._dead || this._sky || this._skyFail) return;
+        try { this.initSky(root.querySelector('.dx-sky')); this._skyNeedsDraw = true; } catch (e) { this._sky = null; this._skyFail = true; }
+      };
+      if (window.requestIdleCallback) this._skyIdle = requestIdleCallback(initWebGL, { timeout: 250 });
+      else this._skyTimer = setTimeout(initWebGL, 80);
     }
     this.measure();
-    this.forceUpdate();
     return true;
   }
 
@@ -941,9 +956,6 @@ class Component extends DCLogic {
   }
   needsPump() {
     if (this._anim) return true;
-    if (Date.now() - (this._mountAt || 0) < 3400) return true;
-    const n = performance.now();
-    if (this._rev.greet && n - this._rev.greet < 750) return true;
     return false;
   }
 
@@ -987,7 +999,7 @@ float noise(vec2 p) {
 float fbm(vec2 p) {
   float v = 0.0;
   float a = 0.5;
-  for (int i = 0; i < 5; i++) {
+  for (int i = 0; i < 3; i++) {
     v += a * noise(p);
     p = p * 2.03 + vec2(1.7, 9.2);
     a *= 0.5;
@@ -1092,7 +1104,8 @@ void main() {
     const U = {};
     ['uRes', 'uTime', 'uBg', 'uZen', 'uGlow', 'uGlowK', 'uSun', 'uSunA', 'uMoon', 'uMoonA', 'uStars', 'uDay', 'uMouse', 'uHz'].forEach((n) => { U[n] = gl.getUniformLocation(prog, n); });
     const dpr = window.devicePixelRatio || 1;
-    this._sky = { cv: cv, gl: gl, U: U, t0: performance.now(), scale: dpr >= 2 ? 0.9 : 0.75, mx: 0.5, my: 0.5, px: 0, width: cv.clientWidth, height: cv.clientHeight };
+    const rect = cv.getBoundingClientRect();
+    this._sky = { cv: cv, gl: gl, U: U, t0: performance.now(), scale: dpr >= 2 ? 0.65 : 0.6, mx: 0.5, my: 0.5, px: 0, width: rect.width || cv.clientWidth, height: rect.height || cv.clientHeight, left: rect.left, top: rect.top + (window.scrollY || 0) };
   }
   drawSky(ts) {
     const S = this._sky, u = this._skyU;
@@ -1137,23 +1150,37 @@ void main() {
     const F = this._fl || (this._fl = {});
     const S = this.flapSets()[set];
     const now = performance.now();
+    const tgtIdx = S.indexOf(ch);
     let f = F[id];
     if (!f) {
-      const start = set === 'D' ? '0' : ' ';
-      f = F[id] = { cur: start, prev: start, n: 0, tgt: ch, next: now + (o.delay || 0), extra: 0, set: set, step: o.step || 40, big: !!o.big };
+      let start = ch;
+      if (!this._reduce && tgtIdx >= 0 && (set === 'D' || ch !== ' ')) {
+        const steps = o.steps != null ? o.steps : (o.big ? 4 : 2);
+        start = S[(tgtIdx - steps + S.length * 4) % S.length];
+      }
+      f = F[id] = { cur: start, prev: start, n: 0, tgt: ch, next: now + (o.delay || 0), extra: 0, set: set, step: o.step || 64, big: !!o.big, settleAt: 0 };
     } else if (f.tgt !== ch) {
       f.tgt = ch;
+      if (!this._reduce && tgtIdx >= 0) {
+        const curIdx = S.indexOf(f.cur);
+        const dist = curIdx >= 0 ? (tgtIdx - curIdx + S.length) % S.length : 0;
+        const maxSteps = f.big ? 6 : 3;
+        if (dist > maxSteps) {
+          f.cur = S[(tgtIdx - maxSteps + S.length * 4) % S.length];
+        }
+      }
       if (f.next < now) f.next = now;
     }
-    if (S.indexOf(ch) < 0 || this._reduce) { f.cur = ch; f.prev = ch; f.extra = 0; }
+    if (tgtIdx < 0 || this._reduce) { f.cur = ch; f.prev = ch; f.extra = 0; }
     f.id = id;
     return f;
   }
   flapV(f, cls) {
-    return { id: f.id, cur: f.cur, prev: f.prev, cls: cls + ' ' + (f.n === 0 ? 'k0' : f.n % 2 ? 'ka' : 'kb') };
+    const active = f.n > 0 && (f.cur !== f.tgt || f.extra > 0 || f.settleAt > performance.now());
+    return { id: f.id, cur: f.cur, prev: f.prev, cls: cls + ' ' + (!active ? 'k0' : f.n % 2 ? 'ka' : 'kb') };
   }
   // Only the four text leaves of a moving flap need to change.
-  paintFlap(f) {
+  paintFlap(f, settleOnly) {
     if (!this._root) return;
     const cache = this._flapNodes || (this._flapNodes = {});
     let cell = cache[f.id];
@@ -1163,11 +1190,17 @@ void main() {
       const leaf = (selector) => { const span = el.querySelector(selector); return span && (span.querySelector('.sc-interp') || span); };
       cell = cache[f.id] = { el: el, text: ['.fx-h.t > span','.fx-h.b > span','.fx-f.t > span','.fx-f.b > span'].map(leaf) };
     }
+    if (settleOnly) {
+      const cl = cell.el.classList;
+      if (!cl.contains('k0')) { cl.add('k0'); cl.remove('ka', 'kb'); }
+      return;
+    }
     const chars = [f.cur, f.prev, f.prev, f.cur];
     cell.text.forEach((el,i) => { if (el && el.textContent !== chars[i]) el.textContent = chars[i]; });
-    cell.el.classList.remove('k0');
-    cell.el.classList.toggle('ka', f.n % 2 === 1);
-    cell.el.classList.toggle('kb', f.n % 2 === 0);
+    const cl = cell.el.classList;
+    if (cl.contains('k0')) cl.remove('k0');
+    cl.toggle('ka', f.n % 2 === 1);
+    cl.toggle('kb', f.n % 2 === 0);
   }
   stepFlaps() {
     const F = this._fl;
@@ -1176,7 +1209,15 @@ void main() {
     let busy = false, moved = 0, big = false;
     for (const id in F) {
       const f = F[id];
-      if (f.cur === f.tgt && f.extra <= 0) continue;
+      if (f.cur === f.tgt && f.extra <= 0) {
+        if (f.settleAt && now >= f.settleAt) {
+          f.settleAt = 0;
+          this.paintFlap(f, true);
+        } else if (f.settleAt) {
+          busy = true;
+        }
+        continue;
+      }
       busy = true;
       if (now < f.next) continue;
       const drum = S[f.set];
@@ -1184,7 +1225,8 @@ void main() {
       f.prev = f.cur;
       f.cur = drum[(i + 1) % drum.length];
       f.n++;
-      this.paintFlap(f);
+      f.settleAt = now + (f.big ? 280 : 130);
+      this.paintFlap(f, false);
       if (f.extra > 0) f.extra--;
       f.next = now + f.step;
       moved++;
@@ -1201,8 +1243,16 @@ void main() {
     for (const id in F) {
       if (prefix && id.indexOf(prefix) !== 0) continue;
       const f = F[id];
-      f.extra = S[f.set].length;
-      f.next = Math.max(f.next, now + (k++ % 26) * 16);
+      if (!f.big && f.tgt === ' ') continue;
+      const drum = S[f.set];
+      const steps = f.big ? 5 : 3;
+      const tgtIdx = drum.indexOf(f.tgt);
+      if (tgtIdx >= 0) {
+        f.cur = drum[(tgtIdx - steps + drum.length * 4) % drum.length];
+        f.prev = f.cur;
+      }
+      f.extra = 0;
+      f.next = Math.max(f.next, now + (k++ % 22) * 16);
     }
   }
   // mechanical clatter, synthesised (off until the visitor turns it on)
@@ -1257,7 +1307,9 @@ void main() {
     if (this._dead) return;
     const root = this._root || document.querySelector('.dx');
     if (!root) return;
-    let layout = this._layout;
+    const prevLayout = this._layout;
+    let layout = prevLayout;
+    let layoutChanged = false;
     if (refresh || !layout) {
       let sc = root.parentElement;
       while (sc && sc !== document.body && sc !== document.documentElement) {
@@ -1271,8 +1323,16 @@ void main() {
       const top0 = isDoc ? 0 : el.getBoundingClientRect().top;
       const st = el.scrollTop;
       const anchors = Array.from(root.querySelectorAll('[data-anchor]'), el => el.getBoundingClientRect().top - top0 + st);
-      layout = this._layout = { el: el, vh: vh, anchors: anchors, max: el.scrollHeight - vh, live: el.scrollHeight > vh * 1.6 };
-      if (this._sky) { this._sky.width = this._sky.cv.clientWidth; this._sky.height = this._sky.cv.clientHeight; }
+      const nextLayout = { el: el, vh: vh, anchors: anchors, max: el.scrollHeight - vh, live: el.scrollHeight > vh * 1.6 };
+      layoutChanged = !prevLayout || prevLayout.live !== nextLayout.live || prevLayout.vh !== nextLayout.vh || Math.abs(prevLayout.max - nextLayout.max) > 2 || prevLayout.anchors.length !== anchors.length || anchors.some((y, i) => Math.abs(y - prevLayout.anchors[i]) > 2);
+      layout = this._layout = nextLayout;
+      if (this._sky) {
+        const sr = this._sky.cv.getBoundingClientRect();
+        this._sky.width = sr.width || this._sky.cv.clientWidth;
+        this._sky.height = sr.height || this._sky.cv.clientHeight;
+        this._sky.left = sr.left;
+        this._sky.top = sr.top - top0 + st;
+      }
     }
     const st = layout.el.scrollTop, vh = layout.vh;
     const tops = layout.anchors.map(y => y - st);
@@ -1286,7 +1346,7 @@ void main() {
     this._heroVis = tops.length > 1 ? tops[1] > 0 : true;
     this._scrollState = { live: layout.live, tops: tops, probe: vh * 0.42, st: st, prog: layout.max > 0 ? Math.min(1,Math.max(0,st / layout.max)) : 0 };
     this.paintScroll(Date.now());
-    if (refresh || revealed) this.setState(this._scrollState);
+    if (layoutChanged || revealed) this.setState(this._scrollState);
   }
 
   paintScroll(now, context) {
@@ -1539,7 +1599,7 @@ void main() {
   }
   odo(key, digits, fallbackOn) {
     const on = !!this._rev[key] || fallbackOn;
-    const f = (ch) => 'translateY(-' + ((on ? 20 + Number(ch) : 0) * 0.86).toFixed(2) + 'em)';
+    const f = (ch) => 'translateY(-' + ((on ? 10 + Number(ch) : 0) * 0.86).toFixed(2) + 'em)';
     return { a: f(digits[0]), b: f(digits[1]), c: f(digits[2]), d: f(digits[3]) };
   }
   world() {
@@ -1610,7 +1670,7 @@ void main() {
     if (!this._rev) this._rev = {};
     if (!this._h || !this._h.rowSpin) this.makeHandlers();
     if (!this._setRoot) this._setRoot = (el) => { if (el) this._root = el; };
-    if (!this._reel10) { this._reel10 = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; this._reel30 = []; for (let i = 0; i < 30; i++) this._reel30.push(i % 10); }
+    if (!this._reel10) { this._reel10 = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; this._reel30 = []; for (let i = 0; i < 20; i++) this._reel30.push(i % 10); }
     const now = s.now || Date.now();
     const mountAt = this._mountAt || now;
     const d = new Date(now);
@@ -1625,7 +1685,7 @@ void main() {
     const hm = this.fmt(H);
     const ss = this.pad(d.getSeconds());
     const cd = [hm[0], hm[1], hm[3], hm[4], ss[0], ss[1]];
-    const fl = cd.map((ch, i) => this.flapV(this.flapT('c' + i, ch, 'D', { delay: 200 + i * 90, step: i >= 4 ? 60 : 70, big: true }), i >= 4 ? 'fx s' : 'fx'));
+    const fl = cd.map((ch, i) => this.flapV(this.flapT('c' + i, ch, 'D', { delay: 100 + i * 70, step: i >= 4 ? 64 : 74, steps: 3 + (i % 3), big: true }), i >= 4 ? 'fx s' : 'fx'));
 
     // departure rows: each section of the site is a "flight"; status follows the hero time
     const flights = [[7, 9, 'ABOUT', '关于', '#about'], [9, 19, 'WORKS', '作品', '#works'], [19, 22, 'DOCS', '文章', '#writing'], [22, 24, 'CONTACT', '联系', '#contact']];
@@ -1639,7 +1699,7 @@ void main() {
         const p = (str + '          ').slice(0, len);
         const out = [];
         for (let c = 0; c < len; c++) {
-          const f = this.flapT('r' + ri + '_' + key + c, p[c], 'A', { delay: 520 + ri * 170 + (col0 + c) * 26, step: 34 });
+          const f = this.flapT('r' + ri + '_' + key + c, p[c], 'A', { delay: 160 + ri * 90 + (col0 + c) * 14, step: 64, steps: 2 });
           out.push(this.flapV(f, 'fx m' + (toneCls ? ' ' + toneCls : '')));
         }
         return out;
@@ -1710,11 +1770,17 @@ void main() {
     }
 
     // ---- 24h scrubber ----
-    const ticks = [];
-    for (let i = 0; i < 96; i++) {
-      const major = i % 4 === 0;
-      ticks.push({ h: major ? (i % 12 === 0 ? 22 : 14) : 7, c: i / 4 <= H ? hero.fg : (major ? hero.muted : hero.line) });
+    const tickKey = Math.floor(H * 4) + '|' + hero.fg + '|' + hero.muted + '|' + hero.line;
+    if (this._tickKey !== tickKey) {
+      this._tickKey = tickKey;
+      const tks = [];
+      for (let i = 0; i < 96; i++) {
+        const major = i % 4 === 0;
+        tks.push({ h: major ? (i % 12 === 0 ? 22 : 14) : 7, c: i / 4 <= H ? hero.fg : (major ? hero.muted : hero.line) });
+      }
+      this._ticks = tks;
     }
+    const ticks = this._ticks;
     const marks = [[7, '关于', '#about'], [9, '作品', '#works'], [19, '文章', '#writing'], [22, '联系', '#contact']].map((m) => ({ left: m[0] / 24 * 100, hh: this.pad(m[0]), label: m[1], href: m[2] }));
     const hours = [0, 3, 6, 9, 12, 15, 18, 21, 24].map((h) => ({ left: h / 24 * 100, tx: h === 0 ? 0 : h === 24 ? -100 : -50, label: this.pad(h) }));
     const a = this._anim;
@@ -1737,10 +1803,9 @@ void main() {
     const hud = { day: lab >= 48 ? '后天' : lab >= 24 ? '明天' : '今天', hm: labHm, pct: live ? (s.prog || 0) * 100 : H / 24 * 100 };
     const logoRot = 45 + Math.floor(H * 60) * 6;
 
-    // ---- greeting scramble (re-decodes whenever the phase changes) ----
+    // ---- greeting ----
     const phs = this.phase(H);
-    if (this._lastGreet !== phs.greet) { this._lastGreet = phs.greet; this._rev.greet = performance.now(); }
-    const greet = this.scr('greet', phs.greet, 700, false);
+    const greet = phs.greet;
 
     // ---- sections ----
     const labM = ((lab % 24) + 24) % 24;
