@@ -10,13 +10,19 @@
 <meta property="og:description" content="Small apps, useful websites, and experiments in everyday life.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.dayxlab.com/">
-<link rel="stylesheet" href="/assets/dayx/enhancements.css">
+<meta property="og:image" content="https://www.dayxlab.com/assets/dayx/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A split-flap clock and departure board under a sunset sky, with the dayxlab name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/dayx/enhancements.css?v=5">
 <script>window.__resources=window.__resources||{};</script>
-<script src="/assets/dayx/language.js"></script>
+<script src="/assets/dayx/language.js?v=5"></script>
 <script src="/assets/dayx/react.production.min.js" defer></script>
 <script src="/assets/dayx/react-dom.production.min.js" defer></script>
 <script src="/assets/dayx/navigation.js?v=2" defer></script>
 <script src="/assets/dayx/runtime.js" defer></script>
+<script src="/assets/dayx/demos.js" defer></script>
 </head>
 <body>
 <noscript><main class="nojs-home"><h1>dayxlab · 一天的实验室</h1><p>Jun Zheng’s personal laboratory / Jun Zheng 的个人实验室</p><p>The interactive clock needs JavaScript. You can still explore every project below.<br>启用 JavaScript 可体验时钟与天空交互，也可以直接访问以下作品。</p><ul><li><a href="https://postdiff.com/">PostDiff</a> — 追踪 X（Twitter）的平台更新，整理创作者工具。更新附上官方来源，工具价格标注核验日期，让变化有据可查。 / Follow changes on X (Twitter) and discover creator tools. Platform updates link to official sources, and tool prices carry a verification date.</li><li><a href="https://aivideocosts.com/">AI Video Costs</a> — 把不同 AI 视频模型的价格换算成相同片长的成本，附上定价来源，再用预算和影片成本计算器，把创作计划算清楚。 / Compare AI video models at the same clip length, with links to pricing sources. Budget and film-cost calculators help turn an idea into a practical plan.</li><li><a href="https://apps.apple.com/app/id1440244990">Screen TimeLapseZ</a> — 将长时间的屏幕操作浓缩成延时视频，用来记录创作过程、制作教程或回看项目进展。支持轻量录制、自定义水印和多屏捕捉。 / Turn long screen sessions into compact timelapse videos for tutorials and progress logs. Lightweight recording, custom watermarks, and multi-screen capture.</li><li><a href="https://apps.apple.com/app/id6446110050">InvestmentGenieTracker</a> — 为日常快速查看打造的投资组合工具。多账户追踪、清晰图表和简洁的查看流程，让资产概况更容易读懂。 / A portfolio snapshot tool for quick daily checks. Multi-account tracking, readable charts, and a simple review flow keep the overview clear.</li></ul><p><a href="mailto:ansonsiva@mail.grokbot.com">ansonsiva@mail.grokbot.com</a> · <a href="https://github.com/ansonsiva">GitHub</a> · <a href="/archives/">Privacy documents / 隐私文档</a></p></main></noscript>
@@ -356,11 +362,11 @@ body{margin:0}
 <span style="position: absolute; left: 38px; top: 0; width: 12px; height: 1px; background: var(--dx-hero-fg)"></span>
 <span style="position: absolute; left: 0; top: -50px; width: 1px; height: 12px; background: var(--dx-hero-fg)"></span>
 <span style="position: absolute; left: 0; top: 38px; width: 1px; height: 12px; background: var(--dx-hero-fg)"></span>
-<span style="position: absolute; left: {{trk.l}}; right: {{trk.r}}; top: 44px; white-space: nowrap; padding: 5px 9px; border-radius: 4px; border: 1px solid var(--dx-hero-line); background: var(--dx-hero-glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em">{{trk.label}}</span>
+<span style="position: absolute; left: {{trk.l}}; right: {{trk.r}}; top: 44px; white-space: nowrap; padding: 5px 9px; border-radius: 4px; border: 1px solid var(--dx-hero-line); background: var(--dx-hero-glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em" class="trk-label">{{trk.label}}</span>
 </div>
 </sc-if>
 
-<div style="position: relative; z-index: 2; max-width: 1440px; min-height: 920px; margin: 0 auto; padding: clamp(36px, 4.5vw, 60px) clamp(20px, 4.5vw, 64px) 28px; display: flex; flex-direction: column; gap: 26px">
+<div style="position: relative; z-index: 2; max-width: 1440px; min-height: 920px; margin: 0 auto; padding: 36px clamp(20px, 4.5vw, 64px) 28px; display: flex; flex-direction: column; gap: 20px">
 
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px 32px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--dx-hero-muted)">
@@ -368,14 +374,9 @@ body{margin:0}
 <span>{{meta.zone}} · {{meta.utc}}</span>
 <span>{{meta.date}}</span>
 </div>
-<div class="dx-hide-sm" aria-hidden="true" style="min-width: 320px; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.04em; color: var(--dx-hero-muted); text-align: right">
-<sc-for list="{{hud2}}" as="r" hint-placeholder-count="4">
-<span style="white-space: pre">{{r.k}}  <span style="color: var(--dx-hero-fg)">{{r.v}}</span></span>
-</sc-for>
-</div>
 </div>
 
-<div style="max-width: 820px; display: flex; flex-direction: column; gap: 26px">
+<div class="hero-copy" style="max-width: 820px; display: flex; flex-direction: column; gap: 18px">
 <div style="align-self: flex-start; max-width: 100%; display: flex; flex-direction: column; gap: 14px; padding: 14px clamp(12px, 1.4vw, 20px) 14px; border-radius: 18px; background: #0D0D0F; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.07), inset 0 2px 0 rgba(255,255,255,0.04), 0 36px 70px -28px rgba(0,0,0,0.65)">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.14em; color: #F2B85B">
 <span style="display: flex; align-items: center; gap: 8px"><svg width="16" height="16" sc-camel-view-box="0 0 16 16" aria-hidden="true"><path d="M8 1.2c.6 0 1 .9 1 2v3.3l5.6 3.2v1.5L9 9.6v2.7l1.7 1.3v1.1L8 14l-2.7.7v-1.1L7 12.3V9.6l-5.6 1.6V9.7L7 6.5V3.2c0-1.1.4-2 1-2z" fill="currentColor" transform="rotate(90 8 8)"></path></svg>{{t.departures}}</span>
@@ -401,7 +402,7 @@ body{margin:0}
 <span style="padding-left: 15px">STATUS</span>
 </div>
 <sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
-<a href="{{r.href}}" class="fx-rowlink" sc-camel-on-mouse-enter="{{r.spin}}" sc-camel-on-focus="{{r.spin}}" aria-label="{{r.aria}}" style="display: flex; align-items: center; gap: clamp(8px, 1.2vw, 16px); min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 8px">
+<a href="{{r.href}}" class="fx-rowlink" sc-camel-on-mouse-enter="{{r.spin}}" sc-camel-on-focus="{{r.spin}}" aria-label="{{r.aria}}" style="display: flex; align-items: center; gap: clamp(8px, 1.2vw, 16px); padding: 0 8px; margin: 0 -8px; border-radius: 8px">
 <span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{r.time}}" as="q" hint-placeholder-count="5"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span>
 <span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{r.dest}}" as="q" hint-placeholder-count="8"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span>
 <span aria-hidden="true" class="dx-hide-sm" style="width: 34px; font-size: 12px; color: rgba(243,240,232,0.62)">{{r.cn}}</span>
@@ -413,16 +414,24 @@ body{margin:0}
 </sc-for>
 </div>
 
+<a href="#contact" class="fx-rowlink jun-row" sc-camel-on-mouse-enter="{{jun.spin}}" sc-camel-on-focus="{{jun.spin}}" aria-label="{{jun.aria}}" style="display: flex; align-items: center; gap: clamp(8px, 1.2vw, 16px); padding: 6px 8px 0; margin: 0 -8px">
+<span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{jun.time}}" as="q" hint-placeholder-count="5"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span>
+<span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{jun.dest}}" as="q" hint-placeholder-count="8"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span>
+<span aria-hidden="true" class="dx-hide-sm" style="width: 34px; font-size: 12px; color: rgba(243,240,232,0.62)">{{jun.cn}}</span>
+<span aria-hidden="true" style="display: flex; align-items: center; gap: 8px"><span class="{{jun.ledCls}}" style="background: {{jun.led}}; color: {{jun.led}}"></span><span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{jun.status}}" as="q" hint-placeholder-count="9"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span></span>
+</a>
+
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 16px; padding-top: 8px; border-top: 1px solid rgba(243,240,232,0.12); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgba(243,240,232,0.62)">
 <span>{{phase.cn}} · {{t.dayElapsed}} {{clock.pct}}%</span>
-<span style="display: flex; gap: 6px">
+<span style="display: flex; flex-wrap: wrap; gap: 6px">
+<button type="button" class="fx-btn pass-btn" sc-camel-on-click="{{onPass}}">{{t.passButton}}</button>
 <button type="button" class="fx-btn" sc-camel-on-click="{{onShuffle}}">{{t.shuffle}}</button>
 <button type="button" class="fx-btn" sc-camel-on-click="{{onSound}}" aria-pressed="{{snd.on}}"><svg width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.2h2.2L7.4 2.5v9L4.2 8.8H2z"></path><path d="M9.6 4.8a3 3 0 0 1 0 4.4"></path><path d="M11.3 3.2a5.2 5.2 0 0 1 0 7.6"></path></svg>{{snd.label}}</button>
 </span>
 </div>
 </div>
 <h1 style="margin: 0; font-family: 'Instrument Serif', 'Noto Serif SC', 'Songti SC', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.3; letter-spacing: 0.01em">{{greet}}</h1>
-<p style="margin: 0; max-width: 34em; font-size: 18px; line-height: 1.8; color: var(--dx-hero-muted)">{{t.intro}}</p>
+<p style="margin: 0; max-width: 40em; font-size: 17px; line-height: 1.7; color: var(--dx-hero-muted)">{{t.intro}}</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
 <button type="button" class="dx-btn" sc-camel-on-click="{{onPlay}}" style="display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--dx-hero-fg); background: var(--dx-hero-fg); color: var(--dx-hero-inv); font-size: 14px">
 <svg width="12" height="12" sc-camel-view-box="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5v9l8-4.5z" fill="currentColor"></path></svg>
@@ -552,11 +561,10 @@ body{margin:0}
 
 </div>
 </div>
-<a class="project-preview" href="https://postdiff.com/" target="_blank" rel="noopener noreferrer" aria-label="PostDiff">
-<div class="preview-label"><span>PostDiff<small>{{t.short0}}</small></span><span aria-hidden="true">↗</span></div>
-<div class="preview-image ">
-<img src="/assets/dayx/postdiff-preview.png" alt="{{t.previewAlt0}}" loading="lazy" width="1440" height="1000">
-</div></a>
+<div class="project-preview demo-card">
+<a class="preview-label" href="https://postdiff.com/" target="_blank" rel="noopener noreferrer"><span>PostDiff<small>{{t.short0}}</small></span><span aria-hidden="true">↗</span></a>
+<div class="demo-host" data-demo="diff"></div>
+</div>
 </article>
 <!-- work 02 -->
 <article class="dx-row" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 44px 0; border-top: 1px solid var(--dx-works-line)">
@@ -579,11 +587,27 @@ body{margin:0}
 
 </div>
 </div>
-<a class="project-preview" href="https://aivideocosts.com/" target="_blank" rel="noopener noreferrer" aria-label="AI Video Costs">
-<div class="preview-label"><span>AI Video Costs<small>{{t.short1}}</small></span><span aria-hidden="true">↗</span></div>
-<div class="preview-image ">
-<img src="/assets/dayx/aivideocosts-preview.png" alt="{{t.previewAlt1}}" loading="lazy" width="1440" height="1000">
-</div></a>
+<div class="project-preview cost-demo">
+<a class="preview-label" href="https://aivideocosts.com/" target="_blank" rel="noopener noreferrer"><span>AI Video Costs<small>{{t.short1}}</small></span><span aria-hidden="true">↗</span></a>
+<div class="cost-board">
+<div class="cost-length">
+<label for="dx-cost-in">{{t.costLength}}</label>
+<span class="cost-seconds" aria-hidden="true"><sc-for list="{{cost.secs}}" as="q" hint-placeholder-count="2"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for><span>{{t.costUnit}}</span></span>
+</div>
+<input id="dx-cost-in" class="cost-range" type="range" min="5" max="60" step="1" value="{{cost.val}}" aria-valuetext="{{cost.text}}" sc-camel-on-change="{{onCost}}" style="--fill: {{cost.fill}}%">
+<ul class="cost-rows">
+<sc-for list="{{cost.rows}}" as="r" hint-placeholder-count="5">
+<li>
+<span class="cost-name">{{r.name}}<small>{{r.config}}</small></span>
+<span class="dx-sr">{{r.price}}</span>
+<span class="cost-price" aria-hidden="true"><span>$</span><sc-for list="{{r.whole}}" as="q" hint-placeholder-count="2"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for><span>.</span><sc-for list="{{r.cents}}" as="q" hint-placeholder-count="2"><span class="{{q.cls}}" data-flap="{{q.id}}"><span class="fx-h t"><span>{{q.cur}}</span></span><span class="fx-h b"><span>{{q.prev}}</span><i class="fx-sh"></i></span><span class="fx-f t"><span>{{q.prev}}</span></span><span class="fx-f b"><span>{{q.cur}}</span></span></span></sc-for></span>
+<span class="cost-bar" aria-hidden="true"><i style="transform: scaleX({{r.bar}})"></i></span>
+</li>
+</sc-for>
+</ul>
+<p class="cost-note">{{t.costNote}}</p>
+</div>
+</div>
 </article>
 <!-- work 03 -->
 <article class="dx-row" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 44px 0; border-top: 1px solid var(--dx-works-line)">
@@ -606,11 +630,10 @@ body{margin:0}
 <a class="dx-ul" href="/post/privacy-policy-timelapsez-and-lite/" style="padding: 10px 0">{{t.privacy}}</a>
 </div>
 </div>
-<a class="project-preview" href="https://apps.apple.com/app/id1440244990" target="_blank" rel="noopener noreferrer" aria-label="Screen TimeLapseZ">
-<div class="preview-label"><img class="project-icon" src="/images/apps/screen-timelapsez/icon-512.png" alt="" width="48" height="48"><span>Screen TimeLapseZ<small>{{t.short2}}</small></span><span aria-hidden="true">↗</span></div>
-<div class="preview-image ">
-<img src="/images/apps/screen-timelapsez/shot-1.jpg" alt="{{t.previewAlt2}}" loading="lazy" width="1440" height="1000">
-</div></a>
+<div class="project-preview demo-card">
+<a class="preview-label" href="https://apps.apple.com/app/id1440244990" target="_blank" rel="noopener noreferrer"><img class="project-icon" src="/images/apps/screen-timelapsez/icon-512.png" alt="" width="48" height="48"><span>Screen TimeLapseZ<small>{{t.short2}}</small></span><span aria-hidden="true">↗</span></a>
+<div class="demo-host" data-demo="lapse"></div>
+</div>
 </article>
 <!-- work 04 -->
 <article class="dx-row" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 44px 0; border-top: 1px solid var(--dx-works-line); border-bottom: 1px solid var(--dx-works-line)">
@@ -633,11 +656,10 @@ body{margin:0}
 <a class="dx-ul" href="/post/investmentgenietracker-privacy-and-policy/" style="padding: 10px 0">{{t.privacy}}</a>
 </div>
 </div>
-<a class="project-preview" href="https://apps.apple.com/app/id6446110050" target="_blank" rel="noopener noreferrer" aria-label="InvestmentGenieTracker">
-<div class="preview-label"><img class="project-icon" src="/images/apps/investment-genie/icon-512.jpg" alt="" width="48" height="48"><span>InvestmentGenieTracker<small>{{t.short3}}</small></span><span aria-hidden="true">↗</span></div>
-<div class="preview-image phone">
-<img src="/images/apps/investment-genie/shot-1.png" alt="{{t.previewAlt3}}" loading="lazy" width="1242" height="2688">
-</div></a>
+<div class="project-preview demo-card">
+<a class="preview-label" href="https://apps.apple.com/app/id6446110050" target="_blank" rel="noopener noreferrer"><img class="project-icon" src="/images/apps/investment-genie/icon-512.jpg" alt="" width="48" height="48"><span>InvestmentGenieTracker<small>{{t.short3}}</small></span><span aria-hidden="true">↗</span></a>
+<div class="demo-host" data-demo="genie"></div>
+</div>
 </article>
 
 </div>
@@ -662,45 +684,35 @@ body{margin:0}
 </div>
 <div aria-hidden="true" style="position: relative; flex: none; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--dx-writing-line); background: conic-gradient(var(--dx-writing-bandDay) 0deg 90deg, transparent 90deg 270deg, var(--dx-writing-bandDay) 270deg 360deg)"><div style="position: absolute; left: 50%; top: 6px; bottom: 50%; width: 0; transform-origin: 50% 100%; transform: rotate(105deg)"><div style="position: absolute; top: 0; bottom: 0; left: -1px; width: 2px; border-radius: 1px; background: var(--dx-writing-fg)"></div></div><div style="position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--dx-writing-fg)"></div></div>
 </header>
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
 <p style="margin: 0; max-width: 34em; font-size: 18px; line-height: 1.8; color: var(--dx-writing-muted)">{{t.notesIntro}}</p>
-<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px">
-<a class="dx-ul" href="/archives/" style="padding: 10px 0">{{t.archive}}</a>
+<article class="new-app is-floaty">
+<div class="new-copy">
+<div class="new-name"><img src="/images/apps/floaty/icon-192.png" alt="" width="64" height="64" loading="lazy"><div><h3>Floaty</h3><p>{{t.flStatus}}</p></div></div>
+<p class="new-line">{{t.flLine}}</p>
+<p>{{t.flDesc}}</p>
+<ul><li>{{t.flA}}</li><li>{{t.flB}}</li><li>{{t.flC}}</li></ul>
+<a class="dx-ul" href="/post/floaty-privacy-policy/">{{t.privacy}}</a>
 </div>
+<div class="new-demo" data-demo="floaty"></div>
+</article>
+<article class="new-app is-camera">
+<div class="new-copy">
+<div class="new-name"><img src="/images/apps/magiccamera/icon-192.png" alt="" width="64" height="64" loading="lazy"><div><h3>MagicCamera</h3><p>{{t.mcStatus}}</p></div></div>
+<p class="new-line">{{t.mcLine}}</p>
+<p>{{t.mcDesc}}</p>
+<ul><li>{{t.mcA}}</li><li>{{t.mcB}}</li><li>{{t.mcC}}</li></ul>
+<a class="dx-ul" href="/post/magiccamera-privacy-policy/">{{t.privacy}}</a>
 </div>
-
-<div style="display: flex; flex-direction: column; border-bottom: 1px solid var(--dx-writing-line)">
-<a class="dx-post" href="/post/investmentgenietracker-privacy-and-policy/" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 48px; padding: 32px 0; border-top: 1px solid var(--dx-writing-line)">
-<span style="flex: 0 0 120px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: var(--dx-writing-muted)">{{t.postMeta1}}</span>
-<span style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<span class="dx-post-title" style="font-family: 'Instrument Serif', 'Noto Serif SC', 'Songti SC', Georgia, serif; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.2">{{t.postTitle1}}</span>
-<span style="font-size: 16px; line-height: 1.7; color: var(--dx-writing-muted)">{{t.postDesc1}}</span>
-</span>
-<span style="flex: 0 0 230px; display: flex; align-items: center; gap: 14px">
-<span aria-hidden="true" style="position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; background: conic-gradient(var(--dx-writing-accent) 0deg {{p1.deg}}deg, var(--dx-writing-line) {{p1.deg}}deg 360deg)"><span class="dx-hand" style="position: absolute; left: 50%; top: 2px; bottom: 50%; width: 2px; margin-left: -1px; border-radius: 1px; background: var(--dx-writing-fg); transform-origin: 50% 100%; transform: rotate({{p1.deg}}deg)"></span></span>
-<span style="display: flex; flex-direction: column; gap: 3px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-<span style="font-size: 14px">{{t.readMore}}</span>
-
-</span>
-<span aria-hidden="true" class="dx-arrow" style="margin-left: auto; font-size: 18px">↗</span>
-</span>
-</a>
-<a class="dx-post" href="/post/privacy-policy-timelapsez-and-lite/" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 48px; padding: 32px 0; border-top: 1px solid var(--dx-writing-line)">
-<span style="flex: 0 0 120px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: var(--dx-writing-muted)">{{t.postMeta2}}</span>
-<span style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<span class="dx-post-title" style="font-family: 'Instrument Serif', 'Noto Serif SC', 'Songti SC', Georgia, serif; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.2">{{t.postTitle2}}</span>
-<span style="font-size: 16px; line-height: 1.7; color: var(--dx-writing-muted)">{{t.postDesc2}}</span>
-</span>
-<span style="flex: 0 0 230px; display: flex; align-items: center; gap: 14px">
-<span aria-hidden="true" style="position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; background: conic-gradient(var(--dx-writing-accent) 0deg {{p2.deg}}deg, var(--dx-writing-line) {{p2.deg}}deg 360deg)"><span class="dx-hand" style="position: absolute; left: 50%; top: 2px; bottom: 50%; width: 2px; margin-left: -1px; border-radius: 1px; background: var(--dx-writing-fg); transform-origin: 50% 100%; transform: rotate({{p2.deg}}deg)"></span></span>
-<span style="display: flex; flex-direction: column; gap: 3px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-<span style="font-size: 14px">{{t.readMore}}</span>
-
-</span>
-<span aria-hidden="true" class="dx-arrow" style="margin-left: auto; font-size: 18px">↗</span>
-</span>
-</a>
-
+<div class="new-demo" data-demo="camera"></div>
+</article>
+<div class="app-docs" id="privacy">
+<div class="app-docs-head"><h3>{{t.docsTitle}}</h3><a class="dx-ul" href="/archives/">{{t.archive}}</a></div>
+<div class="app-docs-list">
+<a href="/post/floaty-privacy-policy/"><span>Floaty<small>macOS · 2026.12.15</small></span><span aria-hidden="true" class="dx-arrow">→</span></a>
+<a href="/post/magiccamera-privacy-policy/"><span>MagicCamera<small>iOS · 2026.12.18</small></span><span aria-hidden="true" class="dx-arrow">→</span></a>
+<a href="/post/investmentgenietracker-privacy-and-policy/"><span>InvestmentGenieTracker<small>iOS · 2023.02.24</small></span><span aria-hidden="true" class="dx-arrow">→</span></a>
+<a href="/post/privacy-policy-timelapsez-and-lite/"><span>Screen TimeLapseZ &amp; Lite<small>macOS · 2020.01.02</small></span><span aria-hidden="true" class="dx-arrow">→</span></a>
+</div>
 </div>
 </div>
 </section>
@@ -768,8 +780,9 @@ body{margin:0}
 
 </main>
 <!-- ================= 24:00 FOOTER ================= -->
-<footer id="end" data-anchor="5" style="background: var(--dx-foot-bg); color: var(--dx-foot-fg)">
-<div style="max-width: 1440px; margin: 0 auto; padding: clamp(48px, 6vw, 96px) clamp(20px, 4.5vw, 64px) 40px; display: flex; flex-direction: column; gap: 48px">
+<footer id="end" data-anchor="5" style="position: relative; overflow: hidden; background: var(--dx-foot-bg); color: var(--dx-foot-fg)">
+<div class="midnight" data-demo="midnight" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 14vw, 220px) clamp(20px, 4.5vw, 64px) 40px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; color: var(--dx-foot-muted)">{{t.countdown}}</span>
 <p aria-label="{{countdownLabel}}" style="margin: 0 0 0 -0.04em; display: flex; font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(72px, 15vw, 232px); line-height: 0.86; letter-spacing: -0.02em">
@@ -783,10 +796,15 @@ body{margin:0}
 <span class="dx-odo" aria-hidden="true"><span class="dx-reel dx-reel-f" style="transform: {{of.f}}"><sc-for list="{{reel30}}" as="n" hint-placeholder-count="30"><span>{{n}}</span></sc-for></span></span>
 </p>
 </div>
+<div class="new-day">
+<button type="button" class="dx-btn" data-new-day="">{{t.newDay}}</button>
+<button type="button" class="dx-btn ghost" sc-camel-on-click="{{onPass}}">{{t.takePass}}</button>
+</div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 24px; border-top: 1px solid var(--dx-foot-line); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; color: var(--dx-foot-muted)">
 <span>{{t.stay}} <span style="color: var(--dx-foot-fg); font-variant-numeric: tabular-nums">{{stay}}</span></span>
 <span>{{t.renderNote}}</span>
 <span>© {{meta.year}} dayxlab.com · Jun Zheng</span>
+<a class="dx-ul" href="#privacy" style="padding: 12px 0; color: var(--dx-foot-fg)">{{t.docsTitle}}</a>
 <a class="dx-ul" href="#top" style="padding: 12px 0; color: var(--dx-foot-fg)">{{t.backNow}} ↑</a>
 </div>
 </div>
@@ -819,8 +837,8 @@ class Component extends DCLogic {
       window.applyDayxLanguage();
     };
     v.onLanguage = this._switchLanguage;
-    const words = en ? ['About', 'Works', 'Documents', 'Contact'] : ['关于', '作品', '文档', '联系'];
-    v.sc = { aboutCn: en ? '' : words[0], aboutEn: 'About', worksCn: en ? '' : words[1], worksEn: 'Works', writingCn: en ? '' : words[2], writingEn: 'Documents', contactCn: en ? '' : words[3], contactEn: 'Elsewhere' };
+    const words = en ? ['About', 'Works', 'New apps', 'Contact'] : ['关于', '作品', '新作', '联系'];
+    v.sc = { aboutCn: en ? '' : words[0], aboutEn: 'About', worksCn: en ? '' : words[1], worksEn: 'Works', writingCn: en ? '' : words[2], writingEn: 'New apps', contactCn: en ? '' : words[3], contactEn: 'Elsewhere' };
     const d = new Date(this.state.now || Date.now());
     const dateLocale = en ? 'en-US' : 'zh-CN';
     const dateKey = dateLocale + ':' + d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate();
@@ -833,7 +851,7 @@ class Component extends DCLogic {
     if (en) {
       v.hud.day = { '今天':'Today', '明天':'Tomorrow', '后天':'Day after' }[v.hud.day] || 'Today';
       v.phase.cn = v.phase.en;
-      const greetings = { MIDNIGHT:'The lab lights are still on.', DAWN:'A new day. A fresh experiment.', MORNING:'Good morning. Time to make something.', AFTERNOON:'Good afternoon. Experiments in progress.', DUSK:'Good evening. Time for a little reading.', NIGHT:'Good evening. The lab is winding down.' };
+      const greetings = { MIDNIGHT:'The lab lights are still on.', DAWN:'A new day. A fresh experiment.', MORNING:'Good morning. Time to make something.', AFTERNOON:'Good afternoon. Experiments in progress.', DUSK:'Good evening. Something new is on the bench.', NIGHT:'Good evening. The lab is winding down.' };
       v.greet = greetings[v.phase.en];
       v.snd.label = v.snd.on ? 'SOUND ON' : 'SOUND OFF';
       v.ctl.playLabel = this._anim && this._anim.kind === 'play' ? 'Playing…' : 'Play a 24-hour timelapse';
@@ -845,7 +863,10 @@ class Component extends DCLogic {
     v.marks.forEach((r,i) => { r.label = words[i]; });
     const cities = {'上海':'Shanghai','东京':'Tokyo','新加坡':'Singapore','柏林':'Berlin','伦敦':'London','纽约':'New York','旧金山':'San Francisco','悉尼':'Sydney'};
     v.world = v.world.map(c => Object.assign({}, c, {name:en ? cities[c.name] : c.name, ph:en ? ({'深夜':'MIDNIGHT','黎明':'DAWN','上午':'MORNING','午后':'AFTERNOON','黄昏':'DUSK','夜晚':'NIGHT'}[c.ph] || c.ph) : c.ph}));
-    v.hud2 = [{k:'DAYX',v:'PERSONAL LABORATORY'}, {k:'LOCAL',v:v.meta.zone}, {k:'WORKS',v:'02 APPS + 02 WEBSITES'}, {k:'TIME',v:v.meta.utc}];
+    v.jun = this.junVals(en);
+    v.onPass = this._h.pass;
+    v.cost = this.costVals(en);
+    v.onCost = this._h.cost;
     return v;
   }
 
@@ -904,6 +925,7 @@ class Component extends DCLogic {
     window.removeEventListener('scroll', this._onScroll, true);
     window.removeEventListener('resize', this._onResize);
     if (this._layoutObserver) this._layoutObserver.disconnect();
+    if (this._costSeen) this._costSeen.disconnect();
     window.removeEventListener('mousemove', this._onMove);
     document.removeEventListener('mouseleave', this._onLeave);
   }
@@ -923,6 +945,15 @@ class Component extends DCLogic {
       };
       if (window.requestIdleCallback) this._skyIdle = requestIdleCallback(initWebGL, { timeout: 250 });
       else this._skyTimer = setTimeout(initWebGL, 80);
+    }
+    const board = root.querySelector('.cost-board');
+    if (board && !this._costSeen && window.IntersectionObserver) {
+      this._costSeen = new IntersectionObserver((entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        this._costSeen.disconnect();
+        this.shuffle('v');
+      }, { threshold: 0.4 });
+      this._costSeen.observe(board);
     }
     this.measure();
     return true;
@@ -1237,6 +1268,49 @@ void main() {
     if (moved) this.click(big, moved);
     return busy;
   }
+  // Jun's own clock on the departure board. City and status are set in language.js.
+  junVals(en) {
+    const J = window.DAYX_JUN;
+    if (!this._junF) this._junF = new Intl.DateTimeFormat('en-GB', { timeZone: J.zone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    const hm = this._junF.format(new Date()), quiet = Number(hm.slice(0, 2)) < 8;
+    const st = quiet ? 'LAB QUIET' : J.status;
+    const mk = (str, len, key, tone) => (str + '         ').slice(0, len).split('').map((ch, i) => this.flapV(this.flapT('j_' + key + i, ch, 'A', { delay: 560 + i * 14, step: 64, steps: 2 }), 'fx m' + (tone ? ' ' + tone : '')));
+    return {
+      time: mk(hm, 5, 't', 'amb'), dest: mk('JUN', 8, 'd', 'amb'), status: mk(st, 9, 's', ''), cn: en ? '' : '此刻',
+      led: quiet ? '#6A696E' : '#7BD88F', ledCls: 'fx-led' + (quiet ? '' : ' on'), spin: this._h.junSpin,
+      aria: (en ? 'Jun’s local time is ' : 'Jun 的当地时间 ') + hm + ' · ' + (quiet ? (en ? 'lab quiet' : '实验室休息中') : J[en ? 'en' : 'zh'])
+    };
+  }
+  // =============== AI Video Costs demo ===============
+  // Official list prices per second in US cents x 10, copied from aivideocosts.com
+  // (snapshot 2026-12-16). When updating, also change the date in costNote (language.js).
+  costVals(en) {
+    const sec = this._costSec || 30;
+    const audio = en ? ' · with audio' : ' · 含音频';
+    const models = [
+      ['Grok Imagine 1.5 Lite', '720p', 30],
+      ['Veo 3.1 Lite', '720p' + audio, 50],
+      ['Kling 3.0', '720p' + (en ? ' · no audio' : ' · 无音频'), 84],
+      ['Seedance 2.6', '720p', 244],
+      ['Veo 3.1', '720p/1080p' + audio, 400]
+    ];
+    const cell = (id, ch, set, big) => this.flapV(this.flapT(id, ch, set, { step: 48, steps: 3, big: big }), big ? 'fx s' : 'fx m');
+    const max = 400 * 60;
+    return {
+      val: sec, text: sec + (en ? ' seconds' : ' 秒'), fill: ((sec - 5) / 55 * 100).toFixed(1),
+      secs: this.pad(sec).split('').map((ch, i) => cell('vs' + i, ch, 'D', true)),
+      rows: models.map((m, i) => {
+        const cents = Math.round(m[2] * sec / 10);
+        const whole = String(Math.floor(cents / 100)).padStart(2, ' '), part = this.pad(cents % 100);
+        return {
+          name: m[0], config: m[1], price: '$' + whole.trim() + '.' + part, bar: (m[2] * sec / max).toFixed(4),
+          // The tens card uses the drum that includes a blank, so it can flip away below $10.
+          whole: [cell('v' + i + 'a', whole[0], 'A'), cell('v' + i + 'b', whole[1], 'D')],
+          cents: [cell('v' + i + 'c', part[0], 'D'), cell('v' + i + 'd', part[1], 'D')]
+        };
+      })
+    };
+  }
   shuffle(prefix) {
     const F = this._fl;
     if (!F || this._reduce) return;
@@ -1452,6 +1526,16 @@ void main() {
         this._ovAt = Date.now();
         this.forceUpdate();
       },
+      pass: () => {
+        const h = this.realH(Date.now()), T = this.heroTok(h);
+        document.dispatchEvent(new CustomEvent('dayx:pass', { detail: { h: h, zen: T.zenHex, bg: T.bg, fg: T.fg, accent: T.accent, dark: T.dark, phase: this.phase(h).en } }));
+      },
+      cost: (e) => {
+        const v = Number(e && e.target ? e.target.value : NaN);
+        if (!isFinite(v)) return;
+        this._costSec = v;
+        this.forceUpdate();
+      },
       tiltMove: (e) => {
         if (this._reduce) return;
         const el = e.currentTarget;
@@ -1481,6 +1565,12 @@ void main() {
           this.shuffle('c');
         }
         this.forceUpdate();
+      },
+      junSpin: () => {
+        const t = performance.now();
+        if (t - (this._junT || 0) < 1600) return;
+        this._junT = t;
+        this.shuffle('j_');
       },
       rowSpin: [0, 1, 2, 3].map((i) => () => {
         const t = performance.now();
@@ -1570,7 +1660,7 @@ void main() {
     if (h < 8) return { cn: '黎明', en: 'DAWN', greet: '天刚亮，实验室刚刚开门。' };
     if (h < 12) return { cn: '上午', en: 'MORNING', greet: '早上好，正是做实验的时候。' };
     if (h < 17) return { cn: '午后', en: 'AFTERNOON', greet: '午后好，实验进行到一半。' };
-    if (h < 19.5) return { cn: '黄昏', en: 'DUSK', greet: '傍晚好，适合读一点东西。' };
+    if (h < 19.5) return { cn: '黄昏', en: 'DUSK', greet: '傍晚好，来看看新做的东西。' };
     if (h < 23) return { cn: '夜晚', en: 'NIGHT', greet: '晚上好，今天的实验快收尾了。' };
     return { cn: '深夜', en: 'MIDNIGHT', greet: '夜深了，实验室的灯还亮着。' };
   }
@@ -1690,7 +1780,7 @@ void main() {
     const fl = cd.map((ch, i) => this.flapV(this.flapT('c' + i, ch, 'D', { delay: 100 + i * 70, step: i >= 4 ? 64 : 74, steps: 3 + (i % 3), big: true }), i >= 4 ? 'fx s' : 'fx'));
 
     // departure rows: each section of the site is a "flight"; status follows the hero time
-    const flights = [[7, 9, 'ABOUT', '关于', '#about'], [9, 19, 'WORKS', '作品', '#works'], [19, 22, 'DOCS', '文章', '#writing'], [22, 24, 'CONTACT', '联系', '#contact']];
+    const flights = [[7, 9, 'ABOUT', '关于', '#about'], [9, 19, 'WORKS', '作品', '#works'], [19, 22, 'NEW APPS', '新作', '#writing'], [22, 24, 'CONTACT', '联系', '#contact']];
     const rows = flights.map((fz, ri) => {
       let st, tone, led, ledOn = false;
       if (H >= fz[1]) { st = 'DEPARTED'; tone = 'dim'; led = '#6A696E'; }
