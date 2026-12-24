@@ -1,0 +1,30 @@
+/* Floaty product and guide pages. Colors and fonts come from documents.css. */
+a.language-toggle{display:inline-flex;align-items:center;text-decoration:none}
+.floaty-page{padding-bottom:96px}
+.floaty-page section{margin-top:clamp(72px,9vw,128px)}
+.floaty-page .fl-hero{margin-top:clamp(48px,7vw,96px);max-width:900px}
+.fl-icon{display:block;border-radius:20px;margin-bottom:20px}
+.fl-name{margin:0 0 8px;font:400 24px/1.3 var(--display)}
+.floaty-page h1{margin:0;font:400 clamp(44px,7vw,96px)/1.04 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.floaty-page h1:lang(zh){word-break:keep-all}
+.floaty-page h2{margin:0 0 28px;font:400 clamp(32px,4vw,52px)/1.15 var(--display);text-wrap:balance}
+.floaty-page h3{margin:0 0 8px;font:400 26px/1.3 var(--display)}
+.fl-lead{margin:28px 0 32px;max-width:36em;font-size:clamp(18px,1.6vw,21px);line-height:1.7}
+.fl-facts,.fl-note,.fl-byline{margin:20px 0 0;font-size:14px;color:var(--muted)}
+.store-button{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none}
+.store-button:hover{background:var(--accent);color:var(--paper)}
+.fl-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-top:56px;border-radius:14px;background:#eef1f7}
+.fl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,6vw,96px);margin:0}
+.fl-grid dt{font:400 26px/1.3 var(--display)}.fl-grid dd{margin:6px 0 0;color:var(--muted)}
+.fl-steps,.fl-guide ol,.fl-guide ul{max-width:44em;margin:0;padding-left:24px}.fl-steps li,.fl-guide li{margin:12px 0;padding-left:6px}
+.fl-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px);align-items:center;padding:36px 0;border-top:1px solid var(--rule)}
+.fl-feature p{margin:0;color:var(--muted)}
+.floaty-page img:not(.fl-icon){display:block;width:100%;height:auto;border-radius:12px}
+kbd{padding:2px 7px;border:1px solid var(--rule);border-radius:6px;font:14px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap}
+.table-wrap{overflow-x:auto}
+.floaty-page table{width:100%;max-width:860px;border-collapse:collapse;text-align:left;font-size:16px;line-height:1.6}
+.floaty-page th,.floaty-page td{padding:12px 20px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.floaty-page thead th{font-size:14px;color:var(--muted);font-weight:400}.floaty-page tbody th{font-weight:500}
+.faq{max-width:46em;margin-bottom:48px}.faq h3{margin-top:32px}.faq p{margin:0;color:var(--muted)}.faq a{color:var(--accent)}
+.fl-guide{max-width:860px;margin-top:clamp(48px,7vw,88px)}.fl-guide h1{font-size:clamp(40px,6vw,72px)}.fl-guide h2{margin:64px 0 20px;font-size:clamp(28px,3vw,40px)}.fl-guide p,.fl-guide li{max-width:42em}.fl-guide img{margin-top:36px}.fl-guide li a,.fl-name a{color:var(--accent)}.fl-guide>p:last-child{margin-top:48px}
+@media(max-width:720px){.fl-grid,.fl-feature{grid-template-columns:1fr}.fl-video{margin-top:40px}}

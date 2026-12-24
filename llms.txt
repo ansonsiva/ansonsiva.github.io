@@ -1,0 +1,25 @@
+# dayxlab
+
+> Jun Zheng's personal laboratory: small apps and websites.
+
+## Floaty: Window PiP
+
+Floaty: Window PiP is a free macOS menu bar app that shows any window, part of a window, desktop region or whole display in a live floating window that stays on top.
+
+- Price: free. Requires macOS 14 or later (Apple silicon and Intel).
+- App Store ID: 6847599112. Developer: Jun Zheng. Other Mac apps by other developers also use the name Floaty.
+- The float is a live view of the source. It keeps updating when the source is covered or on another Space.
+- Runs locally. Collects no data.
+
+- [Product page](https://www.dayxlab.com/floaty/)
+- [How to keep a window on top on a Mac](https://www.dayxlab.com/floaty/keep-window-on-top-mac/)
+- [中文介绍](https://www.dayxlab.com/floaty/zh/)
+- [Mac App Store](https://apps.apple.com/app/id6847599112)
+- [Privacy policy](https://www.dayxlab.com/post/floaty-privacy-policy/)
+
+## Other projects
+
+- [PostDiff](https://postdiff.com/): follows platform updates on X
+- [AI Video Costs](https://aivideocosts.com/): compares AI video model prices
+- [Screen TimeLapseZ](https://apps.apple.com/app/id1440244990): screen timelapse recorder for Mac
+- [InvestmentGenieTracker](https://apps.apple.com/app/id6446110050): portfolio snapshot tool

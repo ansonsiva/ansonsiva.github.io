@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <title>dayxlab · 一天的实验室</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jun Zheng’s personal laboratory: PostDiff, AI Video Costs, Screen TimeLapseZ, and InvestmentGenieTracker.">
+<meta name="description" content="Jun Zheng’s personal laboratory: Floaty, PostDiff, AI Video Costs, Screen TimeLapseZ, and InvestmentGenieTracker.">
 <link rel="canonical" href="https://www.dayxlab.com/">
 <link rel="icon" href="/favicon.ico">
 <meta property="og:title" content="dayxlab · Jun Zheng’s personal laboratory">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/dayx/enhancements.css?v=5">
 <script>window.__resources=window.__resources||{};</script>
-<script src="/assets/dayx/language.js?v=5"></script>
+<script src="/assets/dayx/language.js?v=6"></script>
 <script src="/assets/dayx/react.production.min.js" defer></script>
 <script src="/assets/dayx/react-dom.production.min.js" defer></script>
 <script src="/assets/dayx/navigation.js?v=2" defer></script>
@@ -25,7 +25,7 @@
 <script src="/assets/dayx/demos.js" defer></script>
 </head>
 <body>
-<noscript><main class="nojs-home"><h1>dayxlab · 一天的实验室</h1><p>Jun Zheng’s personal laboratory / Jun Zheng 的个人实验室</p><p>The interactive clock needs JavaScript. You can still explore every project below.<br>启用 JavaScript 可体验时钟与天空交互，也可以直接访问以下作品。</p><ul><li><a href="https://postdiff.com/">PostDiff</a> — 追踪 X（Twitter）的平台更新，整理创作者工具。更新附上官方来源，工具价格标注核验日期，让变化有据可查。 / Follow changes on X (Twitter) and discover creator tools. Platform updates link to official sources, and tool prices carry a verification date.</li><li><a href="https://aivideocosts.com/">AI Video Costs</a> — 把不同 AI 视频模型的价格换算成相同片长的成本，附上定价来源，再用预算和影片成本计算器，把创作计划算清楚。 / Compare AI video models at the same clip length, with links to pricing sources. Budget and film-cost calculators help turn an idea into a practical plan.</li><li><a href="https://apps.apple.com/app/id1440244990">Screen TimeLapseZ</a> — 将长时间的屏幕操作浓缩成延时视频，用来记录创作过程、制作教程或回看项目进展。支持轻量录制、自定义水印和多屏捕捉。 / Turn long screen sessions into compact timelapse videos for tutorials and progress logs. Lightweight recording, custom watermarks, and multi-screen capture.</li><li><a href="https://apps.apple.com/app/id6446110050">InvestmentGenieTracker</a> — 为日常快速查看打造的投资组合工具。多账户追踪、清晰图表和简洁的查看流程，让资产概况更容易读懂。 / A portfolio snapshot tool for quick daily checks. Multi-account tracking, readable charts, and a simple review flow keep the overview clear.</li></ul><p><a href="mailto:ansonsiva@mail.grokbot.com">ansonsiva@mail.grokbot.com</a> · <a href="https://github.com/ansonsiva">GitHub</a> · <a href="/archives/">Privacy documents / 隐私文档</a></p></main></noscript>
+<noscript><main class="nojs-home"><h1>dayxlab · 一天的实验室</h1><p>Jun Zheng’s personal laboratory / Jun Zheng 的个人实验室</p><p>The interactive clock needs JavaScript. You can still explore every project below.<br>启用 JavaScript 可体验时钟与天空交互，也可以直接访问以下作品。</p><ul><li><a href="/floaty/">Floaty: Window PiP</a> — 把任意窗口、窗口局部或整个显示器变成始终置顶的实时浮窗，免费。<a href="/floaty/zh/">中文介绍</a> / Free Mac app that shows any window, region or display in a live floating window that stays on top.</li><li><a href="https://postdiff.com/">PostDiff</a> — 追踪 X（Twitter）的平台更新，整理创作者工具。更新附上官方来源，工具价格标注核验日期，让变化有据可查。 / Follow changes on X (Twitter) and discover creator tools. Platform updates link to official sources, and tool prices carry a verification date.</li><li><a href="https://aivideocosts.com/">AI Video Costs</a> — 把不同 AI 视频模型的价格换算成相同片长的成本，附上定价来源，再用预算和影片成本计算器，把创作计划算清楚。 / Compare AI video models at the same clip length, with links to pricing sources. Budget and film-cost calculators help turn an idea into a practical plan.</li><li><a href="https://apps.apple.com/app/id1440244990">Screen TimeLapseZ</a> — 将长时间的屏幕操作浓缩成延时视频，用来记录创作过程、制作教程或回看项目进展。支持轻量录制、自定义水印和多屏捕捉。 / Turn long screen sessions into compact timelapse videos for tutorials and progress logs. Lightweight recording, custom watermarks, and multi-screen capture.</li><li><a href="https://apps.apple.com/app/id6446110050">InvestmentGenieTracker</a> — 为日常快速查看打造的投资组合工具。多账户追踪、清晰图表和简洁的查看流程，让资产概况更容易读懂。 / A portfolio snapshot tool for quick daily checks. Multi-account tracking, readable charts, and a simple review flow keep the overview clear.</li></ul><p><a href="mailto:ansonsiva@mail.grokbot.com">ansonsiva@mail.grokbot.com</a> · <a href="https://github.com/ansonsiva">GitHub</a> · <a href="/archives/">Privacy documents / 隐私文档</a></p></main></noscript>
 <a class="skip-home" href="#main">Skip to content / 跳至内容</a>
 <x-dc>
 <helmet>
@@ -691,7 +691,7 @@ body{margin:0}
 <p class="new-line">{{t.flLine}}</p>
 <p>{{t.flDesc}}</p>
 <ul><li>{{t.flA}}</li><li>{{t.flB}}</li><li>{{t.flC}}</li></ul>
-<a class="dx-ul" href="/post/floaty-privacy-policy/">{{t.privacy}}</a>
+<a class="dx-ul" href="{{t.flUrl}}">{{t.flMore}}</a><br><a class="dx-ul" href="{{t.flStore}}">{{t.flGet}}</a><br><a class="dx-ul" href="/post/floaty-privacy-policy/">{{t.privacy}}</a>
 </div>
 <div class="new-demo" data-demo="floaty"></div>
 </article>
