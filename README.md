@@ -33,7 +33,7 @@ Open http://localhost:8765. Serve the site from the root; assets and existing do
 
 Four projects are featured: PostDiff, AI Video Costs, Screen TimeLapseZ, and InvestmentGenieTracker. Existing app screenshots, App Store destinations, reviews, privacy URLs, archives, favicon, and CNAME are preserved. Visible RSS entries have been removed; the existing feed URL remains available to older subscribers. The X profile links to @jasonamFzb24. The presentation and its homepage entry have been removed.
 
-Jun’s row on the departure board (`DAYX_JUN`: timezone and status) is edited at the top of `assets/dayx/language.js`. The 19:00 section introduces Floaty (released December 2026) and MagicCamera; when MagicCamera ships, change `mcStatus` there and add its App Store link to its `new-app` block in `index.html`.
+Jun’s row on the departure board (`DAYX_JUN`: timezone and status) is edited at the top of `assets/dayx/language.js`. The 19:00 section introduces Floaty and MagicCamera (both released December 2026); store status, download labels, and App Store URLs live in `language.js` (`flStatus` / `flStore` / `mcStatus` / `mcStore`).
 
 Floaty has static, crawlable pages in English and Chinese: `floaty/`, `floaty/zh/`, and a `keep-window-on-top-mac/` guide under each, styled by `assets/dayx/floaty.css`. When Floaty’s version, price or features change, update these pages (visible text and JSON-LD) and `llms.txt`. List new pages in `sitemap.xml`.
 
