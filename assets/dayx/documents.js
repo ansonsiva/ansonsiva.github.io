@@ -10,7 +10,7 @@
     button.textContent = en ? '中文 / EN' : 'EN / 中文';
     button.setAttribute('aria-label', en ? '切换为中文' : 'Switch to English');
     button.lang = en ? 'zh-CN' : 'en';
-    document.title = document.body.dataset.app + ' · ' + (en ? 'Privacy policy' : '隐私政策') + ' · dayxlab';
+    document.title = document.body.dataset.app + ' · ' + text.policy + ' · dayxlab';
     document.querySelector('meta[name="description"]').content = text.intro;
     document.querySelector('.document-nav nav').setAttribute('aria-label', en ? 'Main navigation' : '主导航');
     document.querySelector('.policy-toc nav').setAttribute('aria-label', en ? 'Table of contents' : '本页目录');

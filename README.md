@@ -18,6 +18,7 @@ Open http://localhost:8765. Serve the site from the root; assets and existing do
 - The header button switches the complete homepage immediately, including greetings, clock controls, project descriptions, documents, city names, and accessibility labels.
 - Manual preference is saved as `dayx-language` in localStorage. When storage is unavailable, switching still works for the current page.
 - Both privacy pages use the homepage’s visual language, local-time colors, live clock, and language preference. English policy text is preserved except for the requested contact-email update, alongside a Chinese reading translation.
+- ClearTable’s support page, `cleartable/support/`, uses the same document template as the privacy pages. `documents.js` takes the page title from the `policy` string in each page’s copy data.
 
 ## Files
 
